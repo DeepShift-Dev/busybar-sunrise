@@ -1,0 +1,10 @@
+{
+  "format_version": 1,
+  "id": "io.github.deepshift-dev.sunrise",
+  "name": "Sunrise",
+  "version": "1.0.0",
+  "api_version": "27.14.0",
+  "description": "A wake-up light for the bedside: a sunrise glow before your alarm, and an OK-to-get-up light for children.",
+  "author": "DeepShift-Dev",
+  "heap_size_kib": 128
+}

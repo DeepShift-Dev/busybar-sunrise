@@ -1,0 +1,114 @@
+{
+  "format_version": 1,
+  "version": 4,
+  "fields": {
+    "who": {
+      "type": "enum",
+      "label": "Who sleeps",
+      "description": "Adult, the default: the red night clock, the dawn and the alarm. Child: a moon and stars at night instead of the time, then a green OK to get up at the wake time. No ringing, and the menu opens only when OK is held.",
+      "default": "adult",
+      "options": [
+        { "value": "adult", "label": "Adult" },
+        { "value": "child", "label": "Child" }
+      ]
+    },
+    "dawn": {
+      "type": "enum",
+      "label": "Dawn length",
+      "description": "How long the dawn takes, ending at the alarm time.",
+      "default": "30",
+      "options": [
+        { "value": "10", "label": "10 min" },
+        { "value": "20", "label": "20 min" },
+        { "value": "30", "label": "30 min" },
+        { "value": "45", "label": "45 min" }
+      ]
+    },
+    "days": {
+      "type": "enum",
+      "label": "Alarm days",
+      "description": "Which days the alarm rings. Weekdays: Monday to Friday. Weekends: Saturday and Sunday.",
+      "default": "all",
+      "options": [
+        { "value": "all", "label": "Daily" },
+        { "value": "week", "label": "Weekdays" },
+        { "value": "end", "label": "Weekends" }
+      ]
+    },
+    "snooze": {
+      "type": "integer",
+      "label": "Snooze minutes",
+      "description": "How long a snooze lasts, from 1 to 30 minutes.",
+      "default": 9,
+      "min": 1,
+      "max": 30
+    },
+    "sound": {
+      "type": "enum",
+      "label": "Wake sound",
+      "description": "Played softly at the alarm time, a little louder every 45 seconds until it is stopped. Silent: light only.",
+      "default": "chimes",
+      "options": [
+        { "value": "chimes", "label": "Chimes" },
+        { "value": "birds", "label": "Birdsong" },
+        { "value": "off", "label": "Silent" }
+      ]
+    },
+    "night": {
+      "type": "enum",
+      "label": "Night display",
+      "description": "How bright the display stays at night. Off: dark until you turn the wheel or press a button.",
+      "default": "low",
+      "options": [
+        { "value": "off", "label": "Off" },
+        { "value": "lowest", "label": "Lowest" },
+        { "value": "low", "label": "Low" },
+        { "value": "medium", "label": "Medium" }
+      ]
+    },
+    "bright": {
+      "type": "boolean",
+      "label": "Dawn brightness",
+      "description": "On: the display is held low at night and rises to full with the dawn; the bar's own brightness is put back when you leave. Off: only the colours change.",
+      "default": true
+    },
+    "wind": {
+      "type": "enum",
+      "label": "Wind down",
+      "description": "How long the evening light usually takes to fade, from warm white through orange to dark. Each time you start Wind down, turn the wheel to pick another length.",
+      "default": "20",
+      "options": [
+        { "value": "10", "label": "10 min" },
+        { "value": "20", "label": "20 min" },
+        { "value": "30", "label": "30 min" }
+      ]
+    },
+    "step": {
+      "type": "enum",
+      "label": "Wheel step",
+      "description": "How far one click moves the alarm time.",
+      "default": "5",
+      "options": [
+        { "value": "1", "label": "1 min" },
+        { "value": "5", "label": "5 min" },
+        { "value": "10", "label": "10 min" },
+        { "value": "15", "label": "15 min" }
+      ]
+    },
+    "hour24": {
+      "type": "boolean",
+      "label": "24-hour clock",
+      "default": false
+    },
+    "show_tips": {
+      "type": "enum",
+      "label": "Show tips",
+      "description": "Once: the tips show the first time the app opens. Always: they show every time it opens.",
+      "default": "once",
+      "options": [
+        { "value": "once", "label": "Once" },
+        { "value": "always", "label": "Always" }
+      ]
+    }
+  }
+}
